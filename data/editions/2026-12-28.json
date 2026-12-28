@@ -1,109 +1,117 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T04:55:00Z",
-  "scannedCount": 148,
-  "sourcesSucceeded": 15,
+  "generatedAt": "2026-12-28T09:40:46Z",
+  "scannedCount": 240,
+  "sourcesSucceeded": 17,
   "sourcesTotal": 17,
   "focus": "Technical deep-dives: vulnerability research, exploit analysis, malware",
   "articles": [
     {
       "rank": 1,
       "id": "2026-12-28-1",
-      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS (CVE-2026-142748)",
-      "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-      "source": "Unit 42",
-      "sourceUrl": "https://unit42.paloaltonetworks.com",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "summary": "Analysis of critical unauthenticated remote code execution and out-of-bounds read vulnerabilities affecting Microsoft IIS and .NET Framework web servers.",
-      "tags": ["CVE-2026-142748", "Vulnerability"],
+      "title": "One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
+      "url": "https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/",
+      "source": "Check Point Research",
+      "sourceUrl": "https://research.checkpoint.com",
+      "publishedAt": "2026-12-16T15:07:30Z",
+      "summary": "Key Findings The Vulnerability CVE-2026-142748 lets an unauthenticated attacker run code on an IIS server that hosts ASP.NET Framework applications. A single GET request combines a cookieless session token with path traversal to…",
+      "tags": [
+        "CVE-2026-142748",
+        "Supply Chain"
+      ],
       "reason": "Primary research · CVE-2026-142748 · RCE",
-      "readingMinutes": 9,
-      "score": 68.5,
-      "attackFlow": "An unauthenticated remote attacker sends crafted HTTP requests targeting vulnerable Microsoft IIS / .NET Framework request-handling code paths. By chaining CVE-2026-142748 or CVE-2026-105519 (unauthenticated RCE) with CVE-2026-145705 (out-of-bounds read), attackers can leak process memory or achieve arbitrary code execution inside the IIS worker process (`w3wp.exe`).",
+      "readingMinutes": 6,
+      "score": 73.5,
+      "attackFlow": "Key Findings A public proof of concept (PoC) for CVE-2026-142748, a pre-authentication remote code execution flaw in IIS and ASP.NET, came out on December 9, 2026. The Vulnerability CVE-2026-142748 lets an unauthenticated attacker run code on an IIS server that hosts ASP.NET Framework applications.",
       "detection": [
-        "Monitor IIS W3C logs for malformed HTTP requests, unexpected HTTP verb/header combinations, or repeated 500/400 status spikes targeting .NET endpoints.",
-        "Alert on `w3wp.exe` spawning suspicious child processes (`cmd.exe`, `powershell.exe`, `certutil.exe`, or `rundll32.exe`).",
-        "Watch Windows Event Logs for unexpected IIS worker crashes (Event ID 1000/1001) and verify deployed Windows / .NET Framework patches against CVE-2026-142748, CVE-2026-145705, and CVE-2026-105519."
+        "Inventory exposed assets and verify patches/mitigations covering CVE-2026-142748.",
+        "Alert on internet-facing web or appliance services spawning unexpected shells (`sh`, `cmd.exe`, `powershell.exe`) or making unusual outbound connections."
       ]
     },
     {
       "rank": 2,
       "id": "2026-12-28-2",
-      "title": "Unpatched Critical Vulnerabilities in orjson (CVE-2026-111182)",
-      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
-      "source": "Trail of Bits",
-      "sourceUrl": "https://blog.trailofbits.com",
-      "publishedAt": "2026-12-10T00:00:00Z",
-      "summary": "Disclosure of three unpatched critical flaws in the widely used Python JSON library impacting ~20,000 downstream packages, with migration guidance and a temporary fork.",
-      "tags": ["CVE-2026-111182", "Supply Chain"],
-      "reason": "Primary research · CVE-2026-111182 · Supply Chain",
-      "readingMinutes": 8,
-      "score": 66.0,
-      "attackFlow": "Because `orjson` is a compiled native Rust/Python extension used to parse untrusted JSON payloads at high throughput, crafted input triggers CVE-2026-111182, CVE-2026-111186, or CVE-2026-111189 across unpatched `3.10.6` through `3.13.0` builds. With no upstream patch shipped, any service passing external JSON directly to `orjson` remains exposed.",
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "sourceUrl": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+      "publishedAt": "2026-12-16T12:00:00Z",
+      "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771…",
+      "tags": [
+        "CVE-2022-0342",
+        "Memory Safety"
+      ],
+      "reason": "Official advisory · CVE-2022-0342 · Memory",
+      "readingMinutes": 3,
+      "score": 62.55,
+      "attackFlow": "Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements",
       "detection": [
-        "Scan Python lockfiles, SBOMs, and container images (`pip list`, `uv.lock`, `poetry.lock`, Syft/Trivy) for `orjson` versions `3.10.6` through `3.13.0`.",
-        "Audit both direct and transitive dependencies — roughly 3,000 packages depend on `orjson` directly and 17,000 indirectly.",
-        "Monitor Python worker processes for unexpected segmentation faults, panics, or crash loops on API endpoints handling untrusted JSON, and migrate to stdlib `json`, `jiter`, or `meteorjson`."
+        "Inventory exposed assets and verify patches/mitigations covering CVE-2022-0342, CVE-2022-26771, CVE-2022-32793.",
+        "Cross-check the original write-up for specific IOCs, affected version ranges, and vendor detection rules."
       ]
     },
     {
       "rank": 3,
       "id": "2026-12-28-3",
-      "title": "XSS Golfing with AI: Calling Functions Without Parentheses",
-      "url": "https://portswigger.net/research/xss-golfing-with-ai",
-      "source": "PortSwigger Research",
-      "sourceUrl": "https://portswigger.net/research",
-      "publishedAt": "2026-12-22T13:55:00Z",
-      "summary": "Abusing JavaScript's new using declaration to shrink a 127-character XSS vector down to 66 characters with no spaces, quotes, parentheses, brackets, or backticks.",
-      "tags": ["Web Research", "Exploit"],
-      "reason": "Primary research · Web Security · Deep Dive",
-      "readingMinutes": 7,
-      "score": 64.2,
-      "attackFlow": "When an application filters classic XSS syntax (parentheses, spaces, quotes, brackets, backticks, or arrow functions), an attacker abuses modern JavaScript's `using` resource-management declaration syntax to invoke arbitrary functions with controlled arguments. This bypasses naive regex/WAF blocklists and length-constrained injection sinks in as little as 66 characters.",
+      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+      "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+      "source": "Google Project Zero",
+      "sourceUrl": "https://googleprojectzero.blogspot.com",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "summary": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent…",
+      "tags": [
+        "CVE-2026-98432",
+        "Low-Level"
+      ],
+      "reason": "Primary research · CVE-2026-98432 · Kernel",
+      "readingMinutes": 6,
+      "score": 53.23,
+      "attackFlow": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP.",
       "detection": [
-        "Do not rely solely on regex blocklists for `()`, `[]`, or backticks — enforce strict context-aware output encoding and a nonce/hash-based Content Security Policy (CSP).",
-        "Inspect WAF/proxy logs for unexpected JavaScript `using` keywords or `Symbol.dispose` patterns inside query parameters, form fields, or JSON string inputs.",
-        "Use CSP violation reporting (`report-uri` / `report-to`) to catch inline script execution attempts even when obfuscated with novel ECMAScript syntax."
+        "Inventory exposed assets and verify patches/mitigations covering CVE-2026-98432.",
+        "Monitor endpoint telemetry (EDR/Sysmon) for unsigned DLL loads from user-writable paths or unexpected privilege changes on system services."
       ]
     },
     {
       "rank": 4,
       "id": "2026-12-28-4",
-      "title": "CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware",
-      "url": "https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/",
-      "source": "The DFIR Report",
-      "sourceUrl": "https://thedfirreport.com",
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "summary": "Full intrusion teardown from CrushFTP initial access through privilege escalation, lateral movement, data exfiltration, and INC ransomware deployment with detections.",
-      "tags": ["DFIR", "Malware"],
-      "reason": "Primary research · DFIR · Exploit",
-      "readingMinutes": 14,
-      "score": 63.4,
-      "attackFlow": "Operators gain initial access by exploiting an internet-facing CrushFTP server, then establish execution and persistence on the host. From there they escalate privileges, harvest credentials, perform internal discovery and lateral movement, exfiltrate sensitive data, and deploy INC ransomware across the environment.",
+      "title": "XSS golfing with AI",
+      "url": "https://portswigger.net/research/xss-golfing-with-ai",
+      "source": "PortSwigger Research",
+      "sourceUrl": "https://portswigger.net/research",
+      "publishedAt": "2026-12-22T13:55:03Z",
+      "summary": "In this post, I'll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We'll start with a 127 character vector",
+      "tags": [
+        "Web Research"
+      ],
+      "reason": "Primary research · Web Security",
+      "readingMinutes": 6,
+      "score": 49.5,
+      "attackFlow": "Crafted web requests or markup exploit parser/sanitizer discrepancies to bypass access controls or execute untrusted script logic.",
       "detection": [
-        "Alert on CrushFTP service processes (`CrushFTP`, Java runtime) spawning command shells, scripting engines, or reconnaissance binaries.",
-        "Monitor for sudden spikes in outbound transfers to unfamiliar cloud storage or VPS IPs preceding encryption activity.",
-        "Watch EDR/Windows Security logs for credential dumping, new privileged accounts, mass remote service execution, and rapid file-rename bursts characteristic of INC ransomware."
+        "Inspect proxy/WAF logs for malformed headers or anomalous payload patterns, and enforce strict Content Security Policy (CSP) violation reporting.",
+        "Cross-check the original write-up for specific IOCs, affected version ranges, and vendor detection rules."
       ]
     },
     {
       "rank": 5,
       "id": "2026-12-28-5",
-      "title": "Build a Cryptographic Inventory with Cryptogrep",
-      "url": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
+      "title": "Escaping the Lean web editor's sandbox",
+      "url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
       "source": "Trail of Bits",
       "sourceUrl": "https://blog.trailofbits.com",
-      "publishedAt": "2026-12-23T00:00:00Z",
-      "summary": "Introducing Cryptogrep for auditing cryptographic primitives and preparing codebases for post-quantum migration by mapping real cipher usage across repositories.",
-      "tags": ["Cryptography", "Research"],
-      "reason": "Primary research · Crypto · Deep Dive",
+      "publishedAt": "2026-12-22T12:00:00Z",
+      "summary": "We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. The issue was caused by a missing flag in the…",
+      "tags": [
+        "Low-Level"
+      ],
+      "reason": "Primary research · Kernel · Deep Dive",
       "readingMinutes": 7,
-      "score": 57.8,
-      "attackFlow": "Rather than a single active exploit, this addresses cryptographic debt and 'harvest-now, decrypt-later' exposure. Organizations frequently ship legacy algorithms (weak hashes, outdated RSA/ECC sizes, or custom cipher wrappers) hidden inside transitive libraries and services without visibility into where they execute.",
+      "score": 48.7,
+      "attackFlow": "We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. If your team uses Lean or shares it with other systems that run untrusted code on shared infrastructure, define what sandboxed sessions are allowed to share and test whether they can access private resources.",
       "detection": [
-        "Run Cryptogrep in CI/CD or periodic security audits across repositories to inventory active cipher suites, key sizes, and cryptographic libraries.",
-        "Flag deprecated or quantum-vulnerable primitives (e.g., MD5, SHA-1, RC4, static IVs, small RSA moduli) before they reach production.",
-        "Pair static code inventories with TLS/network telemetry to confirm negotiated runtime cipher suites match policy."
+        "Monitor endpoint telemetry (EDR/Sysmon) for unsigned DLL loads from user-writable paths or unexpected privilege changes on system services.",
+        "Cross-check the original write-up for specific IOCs, affected version ranges, and vendor detection rules."
       ]
     }
   ]
