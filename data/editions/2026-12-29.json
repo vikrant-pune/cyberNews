@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T14:44:53Z",
+  "scannedCount": 240,
+  "sourcesSucceeded": 17,
+  "sourcesTotal": 17,
+  "focus": "Technical deep-dives: vulnerability research, exploit analysis, malware",
+  "articles": [
+    {
+      "rank": 1,
+      "id": "2026-12-29-1",
+      "title": "One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
+      "url": "https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/",
+      "source": "Check Point Research",
+      "sourceUrl": "https://research.checkpoint.com",
+      "publishedAt": "2026-12-16T15:07:30Z",
+      "summary": "Key Findings The Vulnerability CVE-2026-142748 lets an unauthenticated attacker run code on an IIS server that hosts ASP.NET Framework applications. A single GET request combines a cookieless session token with path traversal to…",
+      "tags": [
+        "CVE-2026-142748",
+        "Supply Chain"
+      ],
+      "reason": "Primary research · CVE-2026-142748 · RCE",
+      "readingMinutes": 6,
+      "score": 73.5,
+      "attackFlow": "Key Findings A public proof of concept (PoC) for CVE-2026-142748, a pre-authentication remote code execution flaw in IIS and ASP.NET, came out on December 9, 2026. The Vulnerability CVE-2026-142748 lets an unauthenticated attacker run code on an IIS server that hosts ASP.NET Framework applications.",
+      "detection": [
+        "Inventory exposed assets and verify patches/mitigations covering CVE-2026-142748.",
+        "Alert on internet-facing web or appliance services spawning unexpected shells (`sh`, `cmd.exe`, `powershell.exe`) or making unusual outbound connections."
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "2026-12-29-2",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "sourceUrl": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+      "publishedAt": "2026-12-28T12:00:00Z",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654…",
+      "tags": [
+        "CVE-2026-139968",
+        "Vulnerability"
+      ],
+      "reason": "Official advisory · CVE-2026-139968 · Exploit",
+      "readingMinutes": 3,
+      "score": 63.92,
+      "attackFlow": "Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities .",
+      "detection": [
+        "Inventory exposed assets and verify patches/mitigations covering CVE-2026-139968, CVE-2026-152654, CVE-2026-155261.",
+        "Cross-check the original write-up for specific IOCs, affected version ranges, and vendor detection rules."
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2026-12-29-3",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "publishedAt": "2026-12-29T07:50:25Z",
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is…",
+      "tags": [
+        "CVE-2026-81735",
+        "Supply Chain"
+      ],
+      "reason": "CVE-2026-81735 · Exploit · In The Wild",
+      "readingMinutes": 4,
+      "score": 57.7,
+      "attackFlow": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.",
+      "detection": [
+        "Inventory exposed assets and verify patches/mitigations covering CVE-2026-81735.",
+        "Scan SBOMs and lockfiles (direct and transitive dependencies) in CI/CD to identify affected package versions across deployments."
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2026-12-29-4",
+      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+      "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+      "source": "Google Project Zero",
+      "sourceUrl": "https://googleprojectzero.blogspot.com",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "summary": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent…",
+      "tags": [
+        "CVE-2026-98432",
+        "Low-Level"
+      ],
+      "reason": "Primary research · CVE-2026-98432 · Kernel",
+      "readingMinutes": 6,
+      "score": 53.23,
+      "attackFlow": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP.",
+      "detection": [
+        "Inventory exposed assets and verify patches/mitigations covering CVE-2026-98432.",
+        "Monitor endpoint telemetry (EDR/Sysmon) for unsigned DLL loads from user-writable paths or unexpected privilege changes on system services."
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-29-5",
+      "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33658",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu",
+      "publishedAt": "2026-12-29T11:22:43Z",
+      "summary": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]",
+      "tags": [
+        "Malware",
+        "Vulnerability"
+      ],
+      "reason": "Primary research · Exploit · In The Wild",
+      "readingMinutes": 6,
+      "score": 51.08,
+      "attackFlow": "My DShield web honeypot received SharePoint requests on 32 out of 32 days between 4 November and 5 December 2026, 519 in total, and 51 of them were the exploit itself. The exploit is a single POST to /_layouts/15/ToolPane.aspx .",
+      "detection": [
+        "Inspect proxy/WAF logs for malformed headers or anomalous payload patterns, and enforce strict Content Security Policy (CSP) violation reporting.",
+        "Hunt for unusual persistence mechanisms, credential access events, lateral movement, and anomalous outbound data transfers preceding impact."
+      ]
+    }
+  ]
+}
