@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T14:44:53Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T13:52:49Z",
   "scannedCount": 240,
   "sourcesSucceeded": 17,
   "sourcesTotal": 17,
@@ -8,7 +8,7 @@
   "articles": [
     {
       "rank": 1,
-      "id": "2026-12-29-1",
+      "id": "2026-12-30-1",
       "title": "One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
       "url": "https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/",
       "source": "Check Point Research",
@@ -30,29 +30,29 @@
     },
     {
       "rank": 2,
-      "id": "2026-12-29-2",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "id": "2026-12-30-2",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
       "source": "CISA Advisories",
       "sourceUrl": "https://www.cisa.gov/news-events/cybersecurity-advisories",
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654…",
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability…",
       "tags": [
-        "CVE-2026-139968",
+        "CVE-2020-15175",
         "Vulnerability"
       ],
-      "reason": "Official advisory · CVE-2026-139968 · Exploit",
+      "reason": "Official advisory · CVE-2020-15175 · Exploit",
       "readingMinutes": 3,
-      "score": 63.92,
+      "score": 64.53,
       "attackFlow": "Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities .",
       "detection": [
-        "Inventory exposed assets and verify patches/mitigations covering CVE-2026-139968, CVE-2026-152654, CVE-2026-155261.",
+        "Inventory exposed assets and verify patches/mitigations covering CVE-2020-15175, CVE-2026-149358, CVE-2026-161211.",
         "Cross-check the original write-up for specific IOCs, affected version ranges, and vendor detection rules."
       ]
     },
     {
       "rank": 3,
-      "id": "2026-12-29-3",
+      "id": "2026-12-30-3",
       "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
       "source": "The Hacker News",
@@ -65,7 +65,7 @@
       ],
       "reason": "CVE-2026-81735 · Exploit · In The Wild",
       "readingMinutes": 4,
-      "score": 57.7,
+      "score": 62.7,
       "attackFlow": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.",
       "detection": [
         "Inventory exposed assets and verify patches/mitigations covering CVE-2026-81735.",
@@ -74,7 +74,7 @@
     },
     {
       "rank": 4,
-      "id": "2026-12-29-4",
+      "id": "2026-12-30-4",
       "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
       "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
       "source": "Google Project Zero",
@@ -96,7 +96,7 @@
     },
     {
       "rank": 5,
-      "id": "2026-12-29-5",
+      "id": "2026-12-30-5",
       "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
       "url": "https://isc.sans.edu/diary/rss/33658",
       "source": "SANS ISC",
