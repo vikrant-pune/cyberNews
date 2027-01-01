@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-31T14:06:15Z",
+  "updatedAt": "2027-01-01T14:44:23Z",
   "editions": [
+    {
+      "date": "2027-01-01",
+      "count": 5,
+      "scannedCount": 240,
+      "sourcesSucceeded": 17,
+      "leadTitle": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "leadSource": "CISA Advisories"
+    },
     {
       "date": "2026-12-31",
       "count": 5,

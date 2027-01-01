@@ -1,0 +1,122 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T14:44:18Z",
+  "scannedCount": 240,
+  "sourcesSucceeded": 17,
+  "sourcesTotal": 17,
+  "focus": "Technical deep-dives: vulnerability research, exploit analysis, malware",
+  "articles": [
+    {
+      "rank": 1,
+      "id": "2027-01-01-1",
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "sourceUrl": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182…",
+      "tags": [
+        "CVE-2026-107101",
+        "Web Research"
+      ],
+      "reason": "Official advisory · CVE-2026-107101 · Exploit",
+      "readingMinutes": 3,
+      "score": 73.05,
+      "attackFlow": "Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities .",
+      "detection": [
+        "Inventory exposed assets and verify patches/mitigations covering CVE-2026-107101, CVE-2026-107105, CVE-2026-13403.",
+        "Alert on internet-facing web or appliance services spawning unexpected shells (`sh`, `cmd.exe`, `powershell.exe`) or making unusual outbound connections.",
+        "Inspect proxy/WAF logs for malformed headers or anomalous payload patterns, and enforce strict Content Security Policy (CSP) violation reporting."
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "2027-01-01-2",
+      "title": "One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
+      "url": "https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/",
+      "source": "Check Point Research",
+      "sourceUrl": "https://research.checkpoint.com",
+      "publishedAt": "2026-12-16T15:07:30Z",
+      "summary": "Key Findings The Vulnerability CVE-2026-142748 lets an unauthenticated attacker run code on an IIS server that hosts ASP.NET Framework applications. A single GET request combines a cookieless session token with path traversal to…",
+      "tags": [
+        "CVE-2026-142748",
+        "Supply Chain"
+      ],
+      "reason": "Primary research · CVE-2026-142748 · RCE",
+      "readingMinutes": 6,
+      "score": 67.5,
+      "attackFlow": "Key Findings A public proof of concept (PoC) for CVE-2026-142748, a pre-authentication remote code execution flaw in IIS and ASP.NET, came out on December 9, 2026. The Vulnerability CVE-2026-142748 lets an unauthenticated attacker run code on an IIS server that hosts ASP.NET Framework applications.",
+      "detection": [
+        "Inventory exposed assets and verify patches/mitigations covering CVE-2026-142748.",
+        "Alert on internet-facing web or appliance services spawning unexpected shells (`sh`, `cmd.exe`, `powershell.exe`) or making unusual outbound connections."
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2027-01-01-3",
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "publishedAt": "2027-01-01T05:47:13Z",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS…",
+      "tags": [
+        "CVE-2026-160777",
+        "Vulnerability"
+      ],
+      "reason": "CVE-2026-160777 · Exploit · In The Wild",
+      "readingMinutes": 4,
+      "score": 56.78,
+      "attackFlow": "Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.",
+      "detection": [
+        "Inventory exposed assets and verify patches/mitigations covering CVE-2026-160777.",
+        "Cross-check the original write-up for specific IOCs, affected version ranges, and vendor detection rules."
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2027-01-01-4",
+      "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+      "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+      "source": "Unit 42",
+      "sourceUrl": "https://unit42.paloaltonetworks.com",
+      "publishedAt": "2026-12-31T15:00:31Z",
+      "summary": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale.",
+      "tags": [
+        "Malware",
+        "DFIR"
+      ],
+      "reason": "Primary research · Threat Intel",
+      "readingMinutes": 6,
+      "score": 49.5,
+      "attackFlow": "The post Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns appeared first on Unit 42 .",
+      "detection": [
+        "Hunt for unusual persistence mechanisms, credential access events, lateral movement, and anomalous outbound data transfers preceding impact.",
+        "Cross-check the original write-up for specific IOCs, affected version ranges, and vendor detection rules."
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2027-01-01-5",
+      "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
+      "url": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
+      "source": "Google Project Zero",
+      "sourceUrl": "https://googleprojectzero.blogspot.com",
+      "publishedAt": "2026-11-23T08:00:00Z",
+      "summary": "Back in 2017 I did some research into Oracle VirtualBox on Windows. Specifically I focussed on their mechanism to protect their VM processes from the user on the host. The protection was to gate who could open the kernel driver…",
+      "tags": [
+        "CVE-2026-87268",
+        "Low-Level"
+      ],
+      "reason": "Primary research · CVE-2026-87268 · Kernel",
+      "readingMinutes": 7,
+      "score": 48.6,
+      "attackFlow": "The protection was to gate who could open the kernel driver, which might allow for privilege escalation due to the way it was designed. This time I found 3 new bypasses for protected processes, with an additional bug which was a broken fix for the 2020 bypass breaking due to changes in Windows.",
+      "detection": [
+        "Inventory exposed assets and verify patches/mitigations covering CVE-2026-87268.",
+        "Monitor endpoint telemetry (EDR/Sysmon) for unsigned DLL loads from user-writable paths or unexpected privilege changes on system services.",
+        "Hunt for unusual persistence mechanisms, credential access events, lateral movement, and anomalous outbound data transfers preceding impact."
+      ]
+    }
+  ]
+}
