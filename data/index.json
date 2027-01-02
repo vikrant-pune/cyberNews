@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-01T14:44:23Z",
+  "updatedAt": "2027-01-02T13:16:37Z",
   "editions": [
+    {
+      "date": "2027-01-02",
+      "count": 5,
+      "scannedCount": 240,
+      "sourcesSucceeded": 17,
+      "leadTitle": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "leadSource": "CISA Advisories"
+    },
     {
       "date": "2027-01-01",
       "count": 5,

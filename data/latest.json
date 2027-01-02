@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T14:44:18Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T13:16:32Z",
   "scannedCount": 240,
   "sourcesSucceeded": 17,
   "sourcesTotal": 17,
@@ -8,30 +8,29 @@
   "articles": [
     {
       "rank": 1,
-      "id": "2027-01-01-1",
-      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "id": "2027-01-02-1",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
       "source": "CISA Advisories",
       "sourceUrl": "https://www.cisa.gov/news-events/cybersecurity-advisories",
-      "publishedAt": "2026-12-30T12:00:00Z",
-      "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182…",
+      "publishedAt": "2026-12-31T12:00:00Z",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or…",
       "tags": [
-        "CVE-2026-107101",
-        "Web Research"
+        "CVE-2026-160777",
+        "Vulnerability"
       ],
-      "reason": "Official advisory · CVE-2026-107101 · Exploit",
+      "reason": "Official advisory · CVE-2026-160777 · Exploit",
       "readingMinutes": 3,
-      "score": 73.05,
-      "attackFlow": "Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities .",
+      "score": 71.17,
+      "attackFlow": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.",
       "detection": [
-        "Inventory exposed assets and verify patches/mitigations covering CVE-2026-107101, CVE-2026-107105, CVE-2026-13403.",
-        "Alert on internet-facing web or appliance services spawning unexpected shells (`sh`, `cmd.exe`, `powershell.exe`) or making unusual outbound connections.",
-        "Inspect proxy/WAF logs for malformed headers or anomalous payload patterns, and enforce strict Content Security Policy (CSP) violation reporting."
+        "Inventory exposed assets and verify patches/mitigations covering CVE-2026-160777.",
+        "Cross-check the original write-up for specific IOCs, affected version ranges, and vendor detection rules."
       ]
     },
     {
       "rank": 2,
-      "id": "2027-01-01-2",
+      "id": "2027-01-02-2",
       "title": "One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
       "url": "https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/",
       "source": "Check Point Research",
@@ -53,29 +52,29 @@
     },
     {
       "rank": 3,
-      "id": "2027-01-01-3",
-      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "id": "2027-01-02-3",
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
       "source": "The Hacker News",
       "sourceUrl": "https://thehackernews.com",
-      "publishedAt": "2027-01-01T05:47:13Z",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS…",
+      "publishedAt": "2026-12-31T08:48:35Z",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV)…",
       "tags": [
-        "CVE-2026-160777",
+        "CVE-2026-107101",
         "Vulnerability"
       ],
-      "reason": "CVE-2026-160777 · Exploit · In The Wild",
+      "reason": "CVE-2026-107101 · Exploit · In The Wild",
       "readingMinutes": 4,
       "score": 56.78,
-      "attackFlow": "Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.",
+      "attackFlow": "Refer to the original research write-up for the exact root-cause walkthrough, prerequisites, and exploitation chain.",
       "detection": [
-        "Inventory exposed assets and verify patches/mitigations covering CVE-2026-160777.",
+        "Inventory exposed assets and verify patches/mitigations covering CVE-2026-107101.",
         "Cross-check the original write-up for specific IOCs, affected version ranges, and vendor detection rules."
       ]
     },
     {
       "rank": 4,
-      "id": "2027-01-01-4",
+      "id": "2027-01-02-4",
       "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
       "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
       "source": "Unit 42",
@@ -97,7 +96,7 @@
     },
     {
       "rank": 5,
-      "id": "2027-01-01-5",
+      "id": "2027-01-02-5",
       "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
       "url": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
       "source": "Google Project Zero",

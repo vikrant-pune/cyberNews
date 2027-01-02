@@ -1,0 +1,121 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T13:16:32Z",
+  "scannedCount": 240,
+  "sourcesSucceeded": 17,
+  "sourcesTotal": 17,
+  "focus": "Technical deep-dives: vulnerability research, exploit analysis, malware",
+  "articles": [
+    {
+      "rank": 1,
+      "id": "2027-01-02-1",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "CISA Advisories",
+      "sourceUrl": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+      "publishedAt": "2026-12-31T12:00:00Z",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or…",
+      "tags": [
+        "CVE-2026-160777",
+        "Vulnerability"
+      ],
+      "reason": "Official advisory · CVE-2026-160777 · Exploit",
+      "readingMinutes": 3,
+      "score": 71.17,
+      "attackFlow": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.",
+      "detection": [
+        "Inventory exposed assets and verify patches/mitigations covering CVE-2026-160777.",
+        "Cross-check the original write-up for specific IOCs, affected version ranges, and vendor detection rules."
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "2027-01-02-2",
+      "title": "One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
+      "url": "https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/",
+      "source": "Check Point Research",
+      "sourceUrl": "https://research.checkpoint.com",
+      "publishedAt": "2026-12-16T15:07:30Z",
+      "summary": "Key Findings The Vulnerability CVE-2026-142748 lets an unauthenticated attacker run code on an IIS server that hosts ASP.NET Framework applications. A single GET request combines a cookieless session token with path traversal to…",
+      "tags": [
+        "CVE-2026-142748",
+        "Supply Chain"
+      ],
+      "reason": "Primary research · CVE-2026-142748 · RCE",
+      "readingMinutes": 6,
+      "score": 67.5,
+      "attackFlow": "Key Findings A public proof of concept (PoC) for CVE-2026-142748, a pre-authentication remote code execution flaw in IIS and ASP.NET, came out on December 9, 2026. The Vulnerability CVE-2026-142748 lets an unauthenticated attacker run code on an IIS server that hosts ASP.NET Framework applications.",
+      "detection": [
+        "Inventory exposed assets and verify patches/mitigations covering CVE-2026-142748.",
+        "Alert on internet-facing web or appliance services spawning unexpected shells (`sh`, `cmd.exe`, `powershell.exe`) or making unusual outbound connections."
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2027-01-02-3",
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "publishedAt": "2026-12-31T08:48:35Z",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV)…",
+      "tags": [
+        "CVE-2026-107101",
+        "Vulnerability"
+      ],
+      "reason": "CVE-2026-107101 · Exploit · In The Wild",
+      "readingMinutes": 4,
+      "score": 56.78,
+      "attackFlow": "Refer to the original research write-up for the exact root-cause walkthrough, prerequisites, and exploitation chain.",
+      "detection": [
+        "Inventory exposed assets and verify patches/mitigations covering CVE-2026-107101.",
+        "Cross-check the original write-up for specific IOCs, affected version ranges, and vendor detection rules."
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2027-01-02-4",
+      "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+      "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+      "source": "Unit 42",
+      "sourceUrl": "https://unit42.paloaltonetworks.com",
+      "publishedAt": "2026-12-31T15:00:31Z",
+      "summary": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale.",
+      "tags": [
+        "Malware",
+        "DFIR"
+      ],
+      "reason": "Primary research · Threat Intel",
+      "readingMinutes": 6,
+      "score": 49.5,
+      "attackFlow": "The post Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns appeared first on Unit 42 .",
+      "detection": [
+        "Hunt for unusual persistence mechanisms, credential access events, lateral movement, and anomalous outbound data transfers preceding impact.",
+        "Cross-check the original write-up for specific IOCs, affected version ranges, and vendor detection rules."
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2027-01-02-5",
+      "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
+      "url": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
+      "source": "Google Project Zero",
+      "sourceUrl": "https://googleprojectzero.blogspot.com",
+      "publishedAt": "2026-11-23T08:00:00Z",
+      "summary": "Back in 2017 I did some research into Oracle VirtualBox on Windows. Specifically I focussed on their mechanism to protect their VM processes from the user on the host. The protection was to gate who could open the kernel driver…",
+      "tags": [
+        "CVE-2026-87268",
+        "Low-Level"
+      ],
+      "reason": "Primary research · CVE-2026-87268 · Kernel",
+      "readingMinutes": 7,
+      "score": 48.6,
+      "attackFlow": "The protection was to gate who could open the kernel driver, which might allow for privilege escalation due to the way it was designed. This time I found 3 new bypasses for protected processes, with an additional bug which was a broken fix for the 2020 bypass breaking due to changes in Windows.",
+      "detection": [
+        "Inventory exposed assets and verify patches/mitigations covering CVE-2026-87268.",
+        "Monitor endpoint telemetry (EDR/Sysmon) for unsigned DLL loads from user-writable paths or unexpected privilege changes on system services.",
+        "Hunt for unusual persistence mechanisms, credential access events, lateral movement, and anomalous outbound data transfers preceding impact."
+      ]
+    }
+  ]
+}
